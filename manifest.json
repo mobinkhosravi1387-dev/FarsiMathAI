@@ -1,0 +1,11 @@
+{
+  "name": "ریاضی‌یار | دستیار هوشمند ریاضی",
+  "short_name": "ریاضی‌یار",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#10172a",
+  "description": "دستیار فارسی حل مسائل ریاضی"
+}
